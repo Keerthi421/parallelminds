@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+chroma_data/
+.pytest_cache/
+.coverage
+.env
+.env.local
